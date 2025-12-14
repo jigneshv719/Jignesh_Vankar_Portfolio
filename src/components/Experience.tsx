@@ -4,6 +4,14 @@ import { Card, CardContent } from '@/components/ui/card';
 const Experience = () => {
   const experiences = [
     {
+      period: '2025-2025',
+      title: 'Wordpress Developer',
+      company: 'VervexMedia LLP.',
+      description: 'Developed and customized responsive WordPress websites at Vervex Media LLP, focusing on performance, usability, and cross-device compatibility.',
+      icon: Server,
+      current: false
+    },
+    {
       period: 'Jan 2022 - March 2025',
       title: 'Full Stack Web Developer',
       company: 'CoreMentors Pvt Ltd',

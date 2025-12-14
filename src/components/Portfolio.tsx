@@ -28,10 +28,28 @@ import AloisImg from '../assets/ALOIS Solutions.png';
 import JalaramLabelsImg from '../assets/Jalaram labels India.png';
 import KaljiDiagnosisImg from '../assets/Kalji Diagnosis Centre.png';
 import SatashaPharmaImg from '../assets/Satasha Pharmaceuticals.png';
+import VervexMedia from '../assets/VervexMedia.png';
+import ApexRoofingImg from '../assets/Apex roofing .png';
 
 const Portfolio = () => {
   const [showAll, setShowAll] = useState(false);
   const projects = [
+    {
+      title: 'APEX ProRoofing and Restoration.',
+      description: 'Built a responsive, professional roofing and restoration website with modern layout and optimized performance.',
+      image: ApexRoofingImg,
+      tags: ['WordPress', 'PHP'],
+      link: 'https://apexproroofingandrestoration.com/',
+      featured: false
+    },
+    {
+      title: 'VervexMedia LLP.',
+      description: 'Developed and customized responsive WordPress websites at Vervex Media LLP, focusing on performance, usability, and cross-device compatibility.',
+      image: VervexMedia,
+      tags: ['WordPress', 'PHP'],
+      link: 'https://vervexmedia.com/',
+      featured: false
+    },
     {
       title: 'Sparowtech Solutions',
       description: 'Modern and responsive SparowTech website highlighting branding, IT & digital marketing services with a sleek contact form integration',
