@@ -1,53 +1,61 @@
-import { Calendar, MapPin, Code, Server, Database } from 'lucide-react';
+import { Calendar, MapPin, Code, Server, Database, PenTool } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 
 const Experience = () => {
   const experiences = [
     {
-      period: '2025-2025',
-      title: 'Wordpress Developer',
-      company: 'VervexMedia LLP.',
-      description: 'Developed and customized responsive WordPress websites at Vervex Media LLP, focusing on performance, usability, and cross-device compatibility.',
+      period: '2026 – Present',
+      title: 'PHP and WordPress Developer',
+      company: 'RMV India Pvt. Ltd.',
+      description: 'Building PHP and WordPress solutions for client and company projects, including theme and plugin customization in a production environment.',
+      icon: Code,
+      current: true
+    },
+    {
+      period: '2025 (2 months)',
+      title: 'WordPress Developer',
+      company: 'Vervex Media LLP',
+      description: 'Developed and customized WordPress websites, focusing on clean layouts, usability, and client-ready pages.',
       icon: Server,
       current: false
     },
     {
-      period: 'Jan 2022 - March 2025',
-      title: 'Full Stack Web Developer',
-      company: 'CoreMentors Pvt Ltd',
-      description: 'Developed responsive websites and full-stack web applications using WordPress, React.js, and Node.js. Worked with APIs, dynamic UI components, and backend logic to deliver scalable solutions. Focused on optimizing performance, maintaining code quality, and ensuring cross-device compatibility.',
-      icon: Code,
+      period: '2022 – 2025 (2.5 years)',
+      title: 'Front-End & Back-End Developer',
+      company: 'CoreMentors Pvt. Ltd.',
+      description: 'Worked across front-end and back-end tasks for client web projects. Solved technical issues across the stack and managed multiple projects at the same time.',
+      icon: Database,
       current: false
     },
     {
-      period: '2022-2022',
-      title: 'Front-end & Back-end Developer',
+      period: '2022 (3 months)',
+      title: 'Front-End Development Intern',
       company: 'Odmantis Pvt. Ltd.',
-      description: '3-month internship covering both front-end and back-end development with focus on modern web technologies and best practices.',
-      icon: Server,
-      current: false
-    },
-    {
-      period: '2021-2022',
-      title: 'Front-end Development Intern',
-      company: 'Balkrushna Technologies Pvt. Ltd.',
-      description: '4-month internship specializing in front-end development using modern frameworks and responsive design principles.',
+      description: 'Built website interfaces with HTML, CSS, and JavaScript during a front-end development internship.',
       icon: Code,
       current: false
     },
     {
-      period: '2020-2021',
-      title: 'Web Development Intern',
-      company: 'Clever Minds TechSoI LLP',
-      description: '3-month internship focused on web development using Node.js and React, gaining hands-on experience with full-stack development.',
+      period: '2022 (4 months)',
+      title: 'Web Development Intern (Node.js & React)',
+      company: 'Balkrushna Technologies Pvt. Ltd.',
+      description: 'Built web application features with Node.js and React, and handled application data with MongoDB.',
       icon: Server,
       current: false
     },
     {
-      period: '2020-2025',
-      title: 'Freelancing (WordPress Development)',
+      period: '2020 – 2021 (3 months)',
+      title: 'UI/UX Design Intern',
+      company: 'Clever Minds TechSol LLP',
+      description: 'Designed website mockups and layouts in Figma for client-facing pages.',
+      icon: PenTool,
+      current: false
+    },
+    {
+      period: '2020 – 2021 (1 year)',
+      title: 'Freelance Web & WordPress Developer',
       company: 'Self-employed',
-      description: 'Web development and WordPress sites for various clients. 1 year of hands-on freelance experience building custom solutions.',
+      description: 'Delivered web and WordPress sites for clients, customized themes and plugins, and built pages with HTML, CSS, JavaScript, and PHP.',
       icon: Database,
       current: false
     }

@@ -4,8 +4,8 @@ import { Download, MessageCircle, Code2, Cpu, Database, Globe, Layers, Github, L
 const Hero = () => {
   const handleDownloadResume = () => {
     const link = document.createElement('a');
-    link.href = '/Jignesh resume.pdf';
-    link.download = 'Jignesh resume.pdf';
+    link.href = '/Jignesh_Vankar_Resume.pdf';
+    link.download = 'Jignesh_Vankar_Resume.pdf';
     link.click();
   };
 
@@ -40,7 +40,7 @@ const Hero = () => {
         <div className="absolute top-32 left-1/2 w-1.5 h-1.5 bg-pink-500/40 rounded-full animate-particles-5"></div>
         <div className="absolute top-96 right-1/4 w-1 h-1 bg-orange-500/40 rounded-full animate-particles-6"></div>
       </div>
-n 
+
       <div className="max-w-7xl mx-auto px-6 sm:px-6 lg:px-8 pt-16 sm:pt-20 pb-12 sm:pb-16 relative z-10">
         <div className="min-h-[calc(100vh-5rem)] sm:min-h-[calc(100vh-5rem)] flex flex-col lg:flex-row items-center justify-between gap-8 sm:gap-12 lg:gap-20">
 
@@ -86,12 +86,12 @@ n
             {/* Description */}
             <p className="text-sm sm:text-base md:text-lg lg:text-xl text-slate-700 dark:text-slate-300 mb-10 sm:mb-8 lg:mb-12 leading-[1.8] sm:leading-relaxed font-normal max-w-2xl mx-auto lg:mx-0 px-4 sm:px-0">
               I craft exceptional digital experiences with{' '}
-              <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">HTML/CSS</span>{' '}
-              and{' '}
+              <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">HTML</span>,{' '}
+              <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">CSS</span>, and{' '}
               <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">JavaScript</span>.
               Expert in{' '}
               <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">WordPress</span>,{' '}
-              <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">Php</span>, and{' '}
+              <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">PHP</span>, and{' '}
               <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">Node.js</span>.
             </p>
 

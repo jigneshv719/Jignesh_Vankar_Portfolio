@@ -13,13 +13,9 @@ import OxygenAbsorbersImg from '../assets/Oxygen Absorbers.png';
 import PharmaDesiccantImg from '../assets/PharmaDesiccant.png';
 import BotanicalPlasticsImg from '../assets/Botanicalplastics.png';
 import ContilImg from '../assets/Contil From The Earth.png';
-import NitricAcidImg from '../assets/Nitric Acid.png';
 import BeautyAcademyImg from '../assets/Beauty Academy .png';
-import SachiInteriorImg from '../assets/Sachi  Interior.png';
 import DesiccantPakImg from '../assets/Desiccant Pak.png';
 import AloisImg from '../assets/ALOIS Solutions.png';
-import JalaramLabelsImg from '../assets/Jalaram labels India.png';
-import KaljiDiagnosisImg from '../assets/Kalji Diagnosis Centre.png';
 import VervexMedia from '../assets/VervexMedia.png';
 import RmvIndiaImg from '../assets/RMV India.png';
 import RmvCareersImg from '../assets/RMV India Careers.png';
@@ -36,7 +32,7 @@ const Portfolio = () => {
       title: 'RMV India',
       description: 'Built a responsive IT services website for RMV India covering infrastructure, cloud, network security, and managed support.',
       image: RmvIndiaImg,
-      tags: ['HTML', 'CSS', 'JavaScript'],
+      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
       link: 'https://rmvindia.in/',
       featured: false
     },
@@ -44,7 +40,7 @@ const Portfolio = () => {
       title: 'RMV India Careers (CRM)',
       description: 'Built a careers portal and hiring CRM for RMV India to publish openings, guide applicants, and manage recruitment.',
       image: RmvCareersImg,
-      tags: ['HTML', 'CSS', 'JavaScript'],
+      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
       link: 'https://careers.rmvindia.in/',
       featured: false
     },
@@ -52,7 +48,7 @@ const Portfolio = () => {
       title: 'Global Indus',
       description: 'Developed a process-equipment website for Global Antico showcasing turnkey chemical plants, products, and industrial solutions.',
       image: GlobalIndusImg,
-      tags: ['HTML', 'CSS', 'JavaScript'],
+      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
       link: 'https://globalindus.in/',
       featured: false
     },
@@ -60,7 +56,7 @@ const Portfolio = () => {
       title: 'Global PTFE Lining',
       description: 'Built a product website for PTFE lined pipes, fittings, valves, and fluoropolymer systems used in corrosive industries.',
       image: GlobalPtfeImg,
-      tags: ['HTML', 'CSS', 'JavaScript'],
+      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
       link: 'https://www.globalptfelining.com/',
       featured: false
     },
@@ -68,7 +64,7 @@ const Portfolio = () => {
       title: 'Salvi Fasteners',
       description: 'Developed a WordPress catalog site for Salvi Fasteners covering bolts, nuts, washers, and custom industrial fasteners.',
       image: SalviFastenersImg,
-      tags: ['WordPress', 'PHP'],
+      tags: ['WordPress', 'HTML', 'CSS', 'JavaScript', 'PHP'],
       link: 'https://www.salvifasteners.com/',
       featured: false
     },
@@ -76,7 +72,7 @@ const Portfolio = () => {
       title: 'Tanroop',
       description: 'Built an e-commerce store for Tanroop ethnic wear with collections, product pages, pricing, and checkout.',
       image: TanroopImg,
-      tags: ['HTML', 'CSS', 'JavaScript'],
+      tags: ['React', 'HTML', 'CSS', 'JavaScript'],
       link: 'https://tanroop.com/',
       featured: false
     },
@@ -84,7 +80,7 @@ const Portfolio = () => {
       title: 'Sharvik Industries',
       description: 'Built an e-commerce site for Sharvik Industries showcasing Sharvilon stationery, school supplies, and bulk enquiries.',
       image: SharvikImg,
-      tags: ['HTML', 'CSS', 'JavaScript'],
+      tags: ['React', 'HTML', 'CSS', 'JavaScript'],
       link: 'https://www.sharvikindustries.com/',
       featured: false
     },
@@ -92,7 +88,7 @@ const Portfolio = () => {
       title: 'VervexMedia LLP.',
       description: 'Built a patient-acquisition website for VerveX Media, helping independent medical practices grow through ads and a clear booking flow.',
       image: VervexMedia,
-      tags: ['WordPress', 'PHP'],
+      tags: ['HTML', 'CSS', 'JavaScript'],
       link: 'https://vervexmedia.com/',
       featured: false
     },
@@ -100,7 +96,7 @@ const Portfolio = () => {
       title: 'Sparowtech Solutions',
       description: 'Built the current SparowTech site for branding, web design, mobile apps, UI/UX, digital marketing, and IT consulting in Vadodara.',
       image: SparowtechImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['React', 'HTML', 'CSS', 'JavaScript'],
       link: 'https://www.sparowtech.com/',
       featured: false
     },
@@ -108,7 +104,7 @@ const Portfolio = () => {
       title: 'Araami-Ecommerce',
       description: 'Built a WordPress e-commerce website with admin dashboard, secure payments, and product management features.',
       image: AraamiImg,
-      tags: ['WordPress', 'PHP', 'JavaScript'],
+      tags: ['WordPress', 'HTML', 'CSS', 'JavaScript', 'PHP'],
       link: 'https://araami.com/',
       featured: true
     },
@@ -133,7 +129,7 @@ const Portfolio = () => {
       title: 'Bioelixer Renewables',
       description: 'Bioelixer Renewables is a Ghaziabad based clean energy company advancing sustainability through biofuels (ethanol), compressed biogas (CBG), and solar energy solutions for communities worldwide.',
       image: BioImg,
-      tags: ['WordPress', 'PHP'],
+      tags: ['WordPress', 'HTML', 'CSS', 'JavaScript', 'PHP'],
       link: 'https://bioelixerrenewables.com/',
       featured: false
     },
@@ -141,7 +137,7 @@ const Portfolio = () => {
       title: 'E&E Construction & Remodel',
       description: 'Built a construction and remodeling website for E&E, with services, a project gallery, and a clear way to start a project.',
       image: EECNRImg,
-      tags: ['WordPress', 'PHP'],
+      tags: ['WordPress', 'HTML', 'CSS', 'JavaScript', 'PHP'],
       link: 'https://eandecnr.com/',
       featured: false
     },
@@ -173,16 +169,8 @@ const Portfolio = () => {
       title: 'Contil From The Earth',
       description: 'Contil India Ltd. (Contil Group) is a trusted exporter and processor of premium pulses, spices, flour, and other grocery products, delivering high-quality food items globally. ',
       image: ContilImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['HTML', 'CSS', 'JavaScript', 'ASP.NET'],
       link: 'https://contilgroup.com/',
-      featured: false
-    },
-    {
-      title: 'Acid Distributor (Static)',
-      description: 'NitricAcid.in is a B2B platform providing high-quality nitric acid and chemical solutions for industrial applications across India.',
-      image: NitricAcidImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
-      link: 'https://www.nitricacid.in/',
       featured: false
     },
     {
@@ -191,14 +179,6 @@ const Portfolio = () => {
       image: BeautyAcademyImg,
       tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
       link: 'https://gcscbeautyacademy.in/',
-      featured: false
-    },
-    {
-      title: "Sachi's Interior Concept",
-      description: 'Sachi Parikh (via sachiparikh.in) is the portfolio site of a professional interior designer and space planner crafting bespoke residential and commercial environments.',
-      image: SachiInteriorImg,
-      tags: ['WordPress', 'JavaScript', 'PHP'],
-      link: 'https://sachiparikh.in/',
       featured: false
     },
     {
@@ -213,24 +193,8 @@ const Portfolio = () => {
       title: 'ALOIS Solutions',
       description: 'Alois Solutions is a global talent and IT services provider delivering staffing, MSP support, payroll, and consulting solutions across the US, UK, India, Australia, and beyond.',
       image: AloisImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['React', 'HTML', 'CSS', 'JavaScript'],
       link: 'https://aloissolutions.com/',
-      featured: false
-    },
-    {
-      title: 'Jalaram labels India',
-      description: 'Jalaram Labels is a Vadodara-based manufacturer and supplier of high-quality barcode ribbons, thermal labels, printed and self-adhesive labels, and barcode printers.',
-      image: JalaramLabelsImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
-      link: 'https://www.jalaramlabels.com/',
-      featured: false
-    },
-    {
-      title: 'Kalji Diagnosis Centre',
-      description: 'Kalji Diagnosis Center (Vadodara) provides 24×7 advanced diagnostic imaging and intervention services—including MRI, CT scan, X-Ray, USG, 2D-3D Echo, and portable diagnostics with in-house pathology and ambulance support. ',
-      image: KaljiDiagnosisImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
-      link: 'https://kaljidiagnosiscenter.com/',
       featured: false
     }
   ];
