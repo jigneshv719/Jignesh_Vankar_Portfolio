@@ -7,44 +7,90 @@ import AraamiImg from '../assets/Araami.png';
 import MadhavenergyImg from '../assets/madhavenergy.png';
 import SparowtechImg from '../assets/Sparowtech.png';
 import HeerImg from '../assets/Heer.png';
-import NamotrustImg from '../assets/Namotrust.png';
 import BioImg from '../assets/Bio.png';
 import EECNRImg from '../assets/E&E Construction & Remodel.png';
-import ElajxImg from '../assets/elajx.png';
 import OxygenAbsorbersImg from '../assets/Oxygen Absorbers.png';
 import PharmaDesiccantImg from '../assets/PharmaDesiccant.png';
-import PhotofilmsImg from '../assets/Photofilms.png';
-import VrixElectricImg from '../assets/Vrix Electric India.png';
 import BotanicalPlasticsImg from '../assets/Botanicalplastics.png';
-import JaypadImg from '../assets/Jaypad.png';
 import ContilImg from '../assets/Contil From The Earth.png';
 import NitricAcidImg from '../assets/Nitric Acid.png';
-import TechRecycleImg from '../assets/TechRecycle.png';
 import BeautyAcademyImg from '../assets/Beauty Academy .png';
 import SachiInteriorImg from '../assets/Sachi  Interior.png';
 import DesiccantPakImg from '../assets/Desiccant Pak.png';
-import GayatriAgriImg from '../assets/Gayarti Agri.png';
 import AloisImg from '../assets/ALOIS Solutions.png';
 import JalaramLabelsImg from '../assets/Jalaram labels India.png';
 import KaljiDiagnosisImg from '../assets/Kalji Diagnosis Centre.png';
-import SatashaPharmaImg from '../assets/Satasha Pharmaceuticals.png';
 import VervexMedia from '../assets/VervexMedia.png';
-import ApexRoofingImg from '../assets/Apex roofing .png';
+import RmvIndiaImg from '../assets/RMV India.png';
+import RmvCareersImg from '../assets/RMV India Careers.png';
+import GlobalIndusImg from '../assets/Global Indus.png';
+import GlobalPtfeImg from '../assets/Global PTFE Lining.png';
+import SalviFastenersImg from '../assets/Salvi Fasteners.png';
+import TanroopImg from '../assets/Tanroop.png';
+import SharvikImg from '../assets/Sharvik Industries.png';
 
 const Portfolio = () => {
   const [showAll, setShowAll] = useState(false);
   const projects = [
     {
-      title: 'APEX ProRoofing and Restoration.',
-      description: 'Built a responsive, professional roofing and restoration website with modern layout and optimized performance.',
-      image: ApexRoofingImg,
+      title: 'RMV India',
+      description: 'Built a responsive IT services website for RMV India covering infrastructure, cloud, network security, and managed support.',
+      image: RmvIndiaImg,
+      tags: ['HTML', 'CSS', 'JavaScript'],
+      link: 'https://rmvindia.in/',
+      featured: false
+    },
+    {
+      title: 'RMV India Careers (CRM)',
+      description: 'Built a careers portal and hiring CRM for RMV India to publish openings, guide applicants, and manage recruitment.',
+      image: RmvCareersImg,
+      tags: ['HTML', 'CSS', 'JavaScript'],
+      link: 'https://careers.rmvindia.in/',
+      featured: false
+    },
+    {
+      title: 'Global Indus',
+      description: 'Developed a process-equipment website for Global Antico showcasing turnkey chemical plants, products, and industrial solutions.',
+      image: GlobalIndusImg,
+      tags: ['HTML', 'CSS', 'JavaScript'],
+      link: 'https://globalindus.in/',
+      featured: false
+    },
+    {
+      title: 'Global PTFE Lining',
+      description: 'Built a product website for PTFE lined pipes, fittings, valves, and fluoropolymer systems used in corrosive industries.',
+      image: GlobalPtfeImg,
+      tags: ['HTML', 'CSS', 'JavaScript'],
+      link: 'https://www.globalptfelining.com/',
+      featured: false
+    },
+    {
+      title: 'Salvi Fasteners',
+      description: 'Developed a WordPress catalog site for Salvi Fasteners covering bolts, nuts, washers, and custom industrial fasteners.',
+      image: SalviFastenersImg,
       tags: ['WordPress', 'PHP'],
-      link: 'https://apexproroofingandrestoration.com/',
+      link: 'https://www.salvifasteners.com/',
+      featured: false
+    },
+    {
+      title: 'Tanroop',
+      description: 'Built an e-commerce store for Tanroop ethnic wear with collections, product pages, pricing, and checkout.',
+      image: TanroopImg,
+      tags: ['HTML', 'CSS', 'JavaScript'],
+      link: 'https://tanroop.com/',
+      featured: false
+    },
+    {
+      title: 'Sharvik Industries',
+      description: 'Built an e-commerce site for Sharvik Industries showcasing Sharvilon stationery, school supplies, and bulk enquiries.',
+      image: SharvikImg,
+      tags: ['HTML', 'CSS', 'JavaScript'],
+      link: 'https://www.sharvikindustries.com/',
       featured: false
     },
     {
       title: 'VervexMedia LLP.',
-      description: 'Developed and customized responsive WordPress websites at Vervex Media LLP, focusing on performance, usability, and cross-device compatibility.',
+      description: 'Built a patient-acquisition website for VerveX Media, helping independent medical practices grow through ads and a clear booking flow.',
       image: VervexMedia,
       tags: ['WordPress', 'PHP'],
       link: 'https://vervexmedia.com/',
@@ -52,7 +98,7 @@ const Portfolio = () => {
     },
     {
       title: 'Sparowtech Solutions',
-      description: 'Modern and responsive SparowTech website highlighting branding, IT & digital marketing services with a sleek contact form integration',
+      description: 'Built the current SparowTech site for branding, web design, mobile apps, UI/UX, digital marketing, and IT consulting in Vadodara.',
       image: SparowtechImg,
       tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
       link: 'https://www.sparowtech.com/',
@@ -77,18 +123,10 @@ const Portfolio = () => {
 
     {
       title: 'Heertel Services',
-      description: 'Responsive and industry-focused websites crafted for solar EPC, digital marketing, and telecom solutions integrating service highlights,project showcases,& PHPMailer-based contact forms.',
+      description: 'Built a telecommunications website for Heer TeleServices covering wholesale VoIP, MNO services, and business consulting.',
       image: HeerImg,
       tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
       link: 'https://heerteleservices.com/',
-      featured: false
-    },
-    {
-      title: 'Namo Trust',
-      description: 'Namo Trust is a charitable organization empowering underserved and remote communities through health camps, environmental outreach, education, and humanitarian aid since 2019.',
-      image: NamotrustImg,
-      tags: ['WordPress', 'PHP'],
-      link: 'https://namotrust.org/',
       featured: false
     },
     {
@@ -101,18 +139,10 @@ const Portfolio = () => {
     },
     {
       title: 'E&E Construction & Remodel',
-      description: 'E & E CNR is a consultancy and training organization offering expert solutions in electrical safety, energy audits, and renewable compliance services.',
+      description: 'Built a construction and remodeling website for E&E, with services, a project gallery, and a clear way to start a project.',
       image: EECNRImg,
       tags: ['WordPress', 'PHP'],
       link: 'https://eandecnr.com/',
-      featured: false
-    },
-    {
-      title: 'Elajx Learning management system (LMS)',
-      description: 'Elajx is a wellness platform offering naturopathy, Ayurveda, and holistic health programs with personalized treatments and online consultations.',
-      image: ElajxImg,
-      tags: ['WordPress', 'PHP'],
-      link: 'https://elajx.com/',
       featured: false
     },
     {
@@ -120,7 +150,7 @@ const Portfolio = () => {
       description: 'Oxygen-Absorbers.com is a U.S.-based supplier of oxygen and desiccant packets—such as their "OxySorb" line—designed to extend shelf life and maintain freshness in food packaging by safely removing oxygen. ',
       image: OxygenAbsorbersImg,
       tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
-      link: 'https://oxygen-absorbers.com/',
+      link: 'https://www.oxygen-absorbers.com/',
       featured: false
     },
     {
@@ -132,35 +162,11 @@ const Portfolio = () => {
       featured: false
     },
     {
-      title: 'Photofilms',
-      description: 'PhotoFilms is a Vadodara-based wedding photography studio that specializes in capturing romantic love stories with cinematic composition and heartfelt storytelling.',
-      image: PhotofilmsImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
-      link: 'https://photofilms.in/',
-      featured: false
-    },
-    {
-      title: 'Vrix Electric India',
-      description: 'Vrix Electric delivers high-quality MCBs, RCCBs, and changeover devices with in-house manufacturing.',
-      image: VrixElectricImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
-      link: 'https://www.vrixelectric.com/',
-      featured: false
-    },
-    {
       title: 'Botanical Plastics',
       description: 'Botanical Plastics provides sustainable solutions with eco-machinery, biodegradable materials, and turnkey green manufacturing services',
       image: BotanicalPlasticsImg,
       tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
       link: 'https://botanicalplastics.com/',
-      featured: false
-    },
-    {
-      title: 'Jaypad Foundation',
-      description: 'Jaypad Foundation is a Vadodara-based non-profit organization launched in December 2022, committed to serving communities through compassion-driven social initiatives and community support.',
-      image: JaypadImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
-      link: 'https://jaypadfoundation.org/',
       featured: false
     },
     {
@@ -180,15 +186,7 @@ const Portfolio = () => {
       featured: false
     },
     {
-      title: 'IT Asset recycling (Static)',
-      description: 'TechRecycle offers certified IT asset disposition and reverse logistics services in Canada—focused on secure data destruction, asset management, and environmentally responsible electronics recycling.',
-      image: TechRecycleImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
-      link: 'https://techrecycle.com/',
-      featured: false
-    },
-    {
-      title: 'Interior Design Website (Dynamic)',
+      title: 'GCSC Beauty Academy',
       description: 'GCSC Beauty Academy in Vadodara offers comprehensive professional training in beauty and salon services—including makeup, nails, mehndi, hairstyling, and salon management—designed to empower students with real-world skills.',
       image: BeautyAcademyImg,
       tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
@@ -196,7 +194,7 @@ const Portfolio = () => {
       featured: false
     },
     {
-      title: 'Sachis Interior ConceptLearning',
+      title: "Sachi's Interior Concept",
       description: 'Sachi Parikh (via sachiparikh.in) is the portfolio site of a professional interior designer and space planner crafting bespoke residential and commercial environments.',
       image: SachiInteriorImg,
       tags: ['WordPress', 'JavaScript', 'PHP'],
@@ -204,27 +202,11 @@ const Portfolio = () => {
       featured: false
     },
     {
-      title: 'Desiccant Pak',
-      description: 'Magnam India provides turnkey dairy and food processing solutions, including pasteurizers, homogenizers, and complete plants for ghee, paneer, curd, and ice cream.(Dynamic Website with Admin Panelhttps)',
+      title: 'Magnam',
+      description: 'Built a project website for Magnam covering dairy and food processing plants, including milk, butter, ice cream, paneer, curd, and ghee lines.',
       image: DesiccantPakImg,
       tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
       link: 'https://www.magnam.in/',
-      featured: false
-    },
-    {
-      title: 'Pharmaceutical Packaging Tubes',
-      description: 'Pharmaceutical Tubes supplies laminated and aluminum tubes—primarily for pharmaceuticals, cosmetics, and food packaging—offering customizable, high-quality solutions to meet industry needs.',
-      image: PharmaDesiccantImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
-      link: 'https://www.magnam.in/',
-      featured: false
-    },
-    {
-      title: 'Gayatri Agri',
-      description: 'Gayatri Agri is an Indian agri-business specializing in manufacturing and processing high-quality Basmati rice and pulses, delivering hygienic food products with sustainable practices.(Signle page Website)',
-      image: GayatriAgriImg,
-      tags: ['WordPress', 'JavaScript', 'PHP'],
-      link: 'https://gayatriagri.com/',
       featured: false
     },
     {
@@ -249,14 +231,6 @@ const Portfolio = () => {
       image: KaljiDiagnosisImg,
       tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
       link: 'https://kaljidiagnosiscenter.com/',
-      featured: false
-    },
-    {
-      title: 'Satasha Pharmaceuticals',
-      description: 'Satasha Pharmaceuticals is a trusted pharmaceutical company committed to delivering quality and affordable GMP-compliant medicines worldwide',
-      image: SatashaPharmaImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
-      link: 'https://www.satashapharma.com/',
       featured: false
     }
   ];
