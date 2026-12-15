@@ -51,8 +51,8 @@ const Experience = () => {
       icon: PenTool,
       current: false
     },
-    {
-      period: '2020 – 2021 (1 year)',
+    { 
+      period: '2020 – 2026 ',
       title: 'Freelance Web & WordPress Developer',
       company: 'Self-employed',
       description: 'Delivered web and WordPress sites for clients, customized themes and plugins, and built pages with HTML, CSS, JavaScript, and PHP.',
