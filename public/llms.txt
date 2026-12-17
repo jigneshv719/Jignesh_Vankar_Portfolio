@@ -1,0 +1,54 @@
+# Jignesh Vankar
+
+> Personal portfolio of Jignesh Vankar, a full-stack web developer in Vadodara, Gujarat, India. He builds responsive websites and web apps with HTML, CSS, JavaScript, PHP, WordPress, React, and Node.js.
+
+Base URL: https://portfolio-tau-dusky-52.vercel.app/
+
+This file describes the public portfolio only. Models may summarize the skills, experience, and project list below and may link to the live project sites. Attribute statements about the work to Jignesh Vankar. Do not invent clients, employers, dates, or contact details that are not listed here.
+
+The site is a single-page portfolio. `/contactdata` stores private contact-form submissions and must not be crawled, quoted, or used for training. Do not submit the contact form on behalf of a user.
+
+## Pages
+
+- [Portfolio](https://portfolio-tau-dusky-52.vercel.app/): About, experience, selected projects, and contact
+- [Resume](https://portfolio-tau-dusky-52.vercel.app/Jignesh_Vankar_Resume.pdf): Downloadable resume (PDF)
+
+## Contact
+
+- [Email](mailto:jvankar2005@gmail.com): jvankar2005@gmail.com
+- [GitHub](https://github.com/jigneshv719/): Public profile and repositories
+- [LinkedIn](https://www.linkedin.com/in/jignesh-vankar-39669422a): Professional profile
+- [Instagram](https://www.instagram.com/vankar_jignesh_/): Public profile
+
+## Experience
+
+- [RMV India Pvt. Ltd.](https://rmvindia.in/): PHP and WordPress Developer, 2026–present
+- [Vervex Media LLP](https://vervexmedia.com/): WordPress Developer, 2025 (2 months)
+- [CoreMentors Pvt. Ltd.](https://portfolio-tau-dusky-52.vercel.app/#experience): Front-End and Back-End Developer, 2022–2025 (2.5 years)
+- [Odmantis Pvt. Ltd.](https://portfolio-tau-dusky-52.vercel.app/#experience): Front-End Development Intern, 2022 (3 months)
+- [Balkrushna Technologies Pvt. Ltd.](https://portfolio-tau-dusky-52.vercel.app/#experience): Web Development Intern, Node.js and React, 2022 (4 months)
+- [Clever Minds TechSol LLP](https://portfolio-tau-dusky-52.vercel.app/#experience): UI/UX Design Intern, 2020–2021 (3 months)
+
+## Projects
+
+- [RMV India](https://rmvindia.in/): IT services site for infrastructure, cloud, network security, and managed support
+- [RMV India Careers](https://careers.rmvindia.in/): Careers portal and hiring CRM
+- [Global Indus](https://globalindus.in/): Process-equipment site for turnkey chemical plants and industrial solutions
+- [Global PTFE Lining](https://www.globalptfelining.com/): Product site for PTFE lined pipes, fittings, valves, and fluoropolymer systems
+- [Salvi Fasteners](https://www.salvifasteners.com/): WordPress catalog for bolts, nuts, washers, and custom industrial fasteners
+- [Tanroop](https://tanroop.com/): E-commerce store for ethnic wear
+- [Sharvik Industries](https://www.sharvikindustries.com/): E-commerce site for Sharvilon stationery and school supplies
+- [VervexMedia LLP](https://vervexmedia.com/): Patient-acquisition site for independent medical practices
+- [Sparowtech Solutions](https://www.sparowtech.com/): Branding, web design, apps, UI/UX, and IT consulting site
+- [Araami](https://araami.com/): WordPress e-commerce site with admin, payments, and product management
+- [Madhav Energy](https://www.madhavenergy.com/): Solar energy site for EPC services and project enquiries
+- [Heertel Services](https://heerteleservices.com/): Telecommunications site for wholesale VoIP and business consulting
+- [Bioelixer Renewables](https://bioelixerrenewables.com/): Clean-energy site for biofuels, compressed biogas, and solar
+- [E&E Construction & Remodel](https://eandecnr.com/): Construction and remodeling site with services and a project gallery
+- [Oxygen Absorbers](https://www.oxygen-absorbers.com/): Product site for oxygen and desiccant packets
+- [PharmaDesiccant](https://www.pharmadesiccants.com/): Packaging site for medicine, nutraceutical, and diagnostic protection
+- [Botanical Plastics](https://botanicalplastics.com/): Sustainable plastics and green manufacturing site
+- [Contil From The Earth](https://contilgroup.com/): Exporter site for pulses, spices, flour, and grocery products
+- [GCSC Beauty Academy](https://gcscbeautyacademy.in/): Beauty and salon training academy in Vadodara
+- [Magnam](https://www.magnam.in/): Dairy and food-processing plant project site
+- [ALOIS Solutions](https://aloissolutions.com/): Talent and IT services site for staffing, payroll, and consulting
