@@ -1,4 +1,4 @@
-import { Code, Server, Database, Terminal, PenTool } from 'lucide-react';
+import { Code, Server, Terminal, PenTool } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 
 const About = () => {
@@ -16,7 +16,7 @@ const About = () => {
     {
       icon: PenTool,
       title: 'Designing Tools',
-      description: 'Canva, Figma, Photoshop, Adobe XD'
+      description: 'Canva, Figma, Photoshop, Adobe XD',
     },
     {
       icon: Terminal,
@@ -26,7 +26,7 @@ const About = () => {
   ];
 
   return (
-    <section className="bg-transparent relative py-24 z-10">
+    <section id="about" className="bg-transparent relative py-24 z-10">
       <div className="max-w-6xl mx-auto px-4 text-center relative z-10">
         <h2 className="text-5xl font-bold mb-4">About Me</h2>
         <p className="text-lg text-muted-foreground mb-12 max-w-3xl mx-auto">

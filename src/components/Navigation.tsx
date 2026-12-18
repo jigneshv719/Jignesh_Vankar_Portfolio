@@ -19,7 +19,7 @@ const Navigation = () => {
     { name: 'Home', href: '#home' },
     { name: 'About', href: '#about' },
     { name: 'Portfolio', href: '#portfolio' },
-    { name: 'View on GitHub', href: 'https://github.com/jigneshv719/', external: true },
+    { name: 'Experience', href: '#experience' },
     { name: 'Contact', href: '#contact' },
   ];
 
@@ -47,13 +47,13 @@ const Navigation = () => {
           </div>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:block">
-            <div className="ml-10 flex items-baseline space-x-8">
+          <div className="hidden lg:block pr-16">
+            <div className="ml-6 flex items-baseline space-x-1">
               {navItems.map((item) => (
                 <button
                   key={item.name}
                   onClick={() => handleNavClick(item.href, item.external)}
-                  className="text-foreground hover:text-primary transition-colors duration-200 px-3 py-2 text-sm font-medium"
+                  className="text-foreground hover:text-primary transition-colors duration-200 px-2 py-2 text-sm font-medium"
                 >
                   {item.name}
                 </button>
@@ -62,7 +62,7 @@ const Navigation = () => {
           </div>
 
           {/* Mobile menu button */}
-          <div className="md:hidden">
+          <div className="lg:hidden mr-14">
             <Button
               variant="ghost"
               size="icon"
@@ -76,7 +76,7 @@ const Navigation = () => {
 
         {/* Mobile Navigation */}
         {isMenuOpen && (
-          <div className="md:hidden">
+          <div className="lg:hidden">
             <div className="px-3 pt-3 pb-4 space-y-2 bg-background/95 backdrop-blur-md rounded-lg mt-2 border border-border/50">
               {navItems.map((item) => (
                 <button

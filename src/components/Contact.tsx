@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, MapPin, Send, Github, Linkedin, Instagram } from 'lucide-react';
+import { Mail, MapPin, Phone, Send, Github, Linkedin, Instagram } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -99,9 +99,15 @@ const Contact = () => {
       link: 'mailto:jvankar2005@gmail.com'
     },
     {
+      icon: Phone,
+      title: 'Phone',
+      value: '+91 9773208306',
+      link: 'tel:+919773208306'
+    },
+    {
       icon: MapPin,
       title: 'Location',
-      value: 'Vadodara, Gujarat, India',
+      value: 'Tarsali, Vadodara, Gujarat, India',
       link: null
     }
   ];
@@ -115,7 +121,7 @@ const Contact = () => {
     {
       icon: Linkedin,
       name: 'LinkedIn',
-      link: 'https://linkedin.com/in/jignesh-vankar-39669422a'
+      link: 'https://www.linkedin.com/in/jigneshvankar'
     },
     {
       icon: Instagram,

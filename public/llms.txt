@@ -1,6 +1,6 @@
 # Jignesh Vankar
 
-> Personal portfolio of Jignesh Vankar, a full-stack web developer in Vadodara, Gujarat, India. He builds responsive websites and web apps with HTML, CSS, JavaScript, PHP, WordPress, React, and Node.js.
+> Personal portfolio of Jignesh Vankar, a web developer and WordPress developer in Tarsali, Vadodara, Gujarat, India. He builds websites and web applications with HTML, CSS, JavaScript, PHP, WordPress, React, Node.js, and MongoDB.
 
 Base URL: https://portfolio-tau-dusky-52.vercel.app/
 
@@ -16,18 +16,20 @@ The site is a single-page portfolio. `/contactdata` stores private contact-form 
 ## Contact
 
 - [Email](mailto:jvankar2005@gmail.com): jvankar2005@gmail.com
+- [Phone](tel:+919773208306): +91 9773208306
 - [GitHub](https://github.com/jigneshv719/): Public profile and repositories
-- [LinkedIn](https://www.linkedin.com/in/jignesh-vankar-39669422a): Professional profile
+- [LinkedIn](https://www.linkedin.com/in/jigneshvankar): Professional profile
 - [Instagram](https://www.instagram.com/vankar_jignesh_/): Public profile
 
 ## Experience
 
 - [RMV India Pvt. Ltd.](https://rmvindia.in/): PHP and WordPress Developer, 2026–present
 - [Vervex Media LLP](https://vervexmedia.com/): WordPress Developer, 2025 (2 months)
-- [CoreMentors Pvt. Ltd.](https://portfolio-tau-dusky-52.vercel.app/#experience): Front-End and Back-End Developer, 2022–2025 (2.5 years)
+- [CoreMentors Pvt. Ltd.](https://portfolio-tau-dusky-52.vercel.app/#experience): Front-End and Back-End Developer, 2022–2025 (3 years)
 - [Odmantis Pvt. Ltd.](https://portfolio-tau-dusky-52.vercel.app/#experience): Front-End Development Intern, 2022 (3 months)
 - [Balkrushna Technologies Pvt. Ltd.](https://portfolio-tau-dusky-52.vercel.app/#experience): Web Development Intern, Node.js and React, 2022 (4 months)
 - [Clever Minds TechSol LLP](https://portfolio-tau-dusky-52.vercel.app/#experience): UI/UX Design Intern, 2020–2021 (3 months)
+- [Self-employed](https://portfolio-tau-dusky-52.vercel.app/#experience): Freelance Web and WordPress Developer, 2020–2021 (1 year)
 
 ## Projects
 

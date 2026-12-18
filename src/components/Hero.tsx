@@ -72,7 +72,7 @@ const Hero = () => {
             {/* Professional Subheading and Badge */}
             <div className="mb-8 sm:mb-8 lg:mb-12">
               <h2 className="text-lg sm:text-2xl md:text-3xl lg:text-4xl font-semibold mb-6 sm:mb-6 flex items-center gap-2 sm:gap-4 justify-center lg:justify-start">
-                <span className="bg-gradient-to-r from-slate-800 via-blue-600 to-slate-800 dark:from-white dark:via-blue-400 dark:to-white bg-clip-text text-transparent font-medium tracking-wide">Full-Stack Developer</span>
+                <span className="bg-gradient-to-r from-slate-800 via-blue-600 to-slate-800 dark:from-white dark:via-blue-400 dark:to-white bg-clip-text text-transparent font-medium tracking-wide">Web Developer | WordPress Developer</span>
                <div className="flex gap-1 sm:gap-2">
                   <div className="w-2 sm:w-3 h-2 sm:h-3 bg-blue-500 rounded-full animate-bounce"></div>
                   <div className="w-2 sm:w-3 h-2 sm:h-3 bg-purple-500 rounded-full animate-bounce delay-100"></div>
@@ -85,13 +85,14 @@ const Hero = () => {
 
             {/* Description */}
             <p className="text-sm sm:text-base md:text-lg lg:text-xl text-slate-700 dark:text-slate-300 mb-10 sm:mb-8 lg:mb-12 leading-[1.8] sm:leading-relaxed font-normal max-w-2xl mx-auto lg:mx-0 px-4 sm:px-0">
-              I craft exceptional digital experiences with{' '}
+              I build user-friendly websites and web applications with{' '}
               <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">HTML</span>,{' '}
-              <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">CSS</span>, and{' '}
-              <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">JavaScript</span>.
-              Expert in{' '}
+              <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">CSS</span>,{' '}
+              <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">JavaScript</span>, and{' '}
+              <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">PHP</span>.
+              Hands-on with{' '}
               <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">WordPress</span>,{' '}
-              <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">PHP</span>, and{' '}
+              <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">React</span>, and{' '}
               <span className="text-slate-900 dark:text-white font-semibold hover:text-slate-700 dark:hover:text-slate-400 transition-colors cursor-pointer border-b-2 border-slate-900 dark:border-white/40 hover:border-slate-700 dark:hover:border-slate-400">Node.js</span>.
             </p>
 
