@@ -30,170 +30,170 @@ const Portfolio = () => {
   const projects = [
     {
       title: 'RMV India',
-      description: 'Built a responsive IT services website for RMV India covering infrastructure, cloud, network security, and managed support.',
+      description: 'Built a responsive IT services site for infrastructure, cloud, and managed support.',
       image: RmvIndiaImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['IT Services', 'PHP', 'Responsive'],
       link: 'https://rmvindia.in/',
       featured: false
     },
     {
       title: 'RMV India Careers (CRM)',
-      description: 'Built a careers portal and hiring CRM for RMV India to publish openings, guide applicants, and manage recruitment.',
+      description: 'Built a careers portal and hiring CRM for openings, applicants, and recruitment.',
       image: RmvCareersImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['CRM', 'PHP', 'Recruitment'],
       link: 'https://careers.rmvindia.in/',
       featured: false
     },
     {
       title: 'Global Indus',
-      description: 'Developed a process-equipment website for Global Antico showcasing turnkey chemical plants, products, and industrial solutions.',
+      description: 'Developed a process-equipment site for chemical plants, products, and industrial solutions.',
       image: GlobalIndusImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['Industrial', 'PHP', 'Catalog'],
       link: 'https://globalindus.in/',
       featured: false
     },
     {
       title: 'Global PTFE Lining',
-      description: 'Built a product website for PTFE lined pipes, fittings, valves, and fluoropolymer systems used in corrosive industries.',
+      description: 'Built a product site for PTFE lined pipes, fittings, valves, and fluoropolymer systems.',
       image: GlobalPtfeImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['Product Site', 'PHP', 'Manufacturing'],
       link: 'https://www.globalptfelining.com/',
       featured: false
     },
     {
       title: 'Salvi Fasteners',
-      description: 'Developed a WordPress catalog site for Salvi Fasteners covering bolts, nuts, washers, and custom industrial fasteners.',
+      description: 'Developed a WordPress catalog for bolts, nuts, washers, and custom fasteners.',
       image: SalviFastenersImg,
-      tags: ['WordPress', 'HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['WordPress', 'Catalog', 'PHP'],
       link: 'https://www.salvifasteners.com/',
       featured: false
     },
     {
       title: 'Tanroop',
-      description: 'Built an e-commerce store for Tanroop ethnic wear with collections, product pages, pricing, and checkout.',
+      description: 'Built an ethnic-wear store with collections, product pages, pricing, and checkout.',
       image: TanroopImg,
-      tags: ['React', 'HTML', 'CSS', 'JavaScript'],
+      tags: ['E-commerce', 'React', 'Fashion'],
       link: 'https://tanroop.com/',
       featured: false
     },
     {
       title: 'Sharvik Industries',
-      description: 'Built an e-commerce site for Sharvik Industries showcasing Sharvilon stationery, school supplies, and bulk enquiries.',
+      description: 'Built an e-commerce site for Sharvilon stationery, school supplies, and bulk enquiries.',
       image: SharvikImg,
-      tags: ['React', 'HTML', 'CSS', 'JavaScript'],
+      tags: ['E-commerce', 'React', 'Stationery'],
       link: 'https://www.sharvikindustries.com/',
       featured: false
     },
     {
       title: 'VervexMedia LLP.',
-      description: 'Built a patient-acquisition website for VerveX Media, helping independent medical practices grow through ads and a clear booking flow.',
+      description: 'Built a patient-acquisition site for medical practices, with ads and a clear booking flow.',
       image: VervexMedia,
-      tags: ['HTML', 'CSS', 'JavaScript'],
+      tags: ['Marketing', 'JavaScript', 'Lead Gen'],
       link: 'https://vervexmedia.com/',
       featured: false
     },
     {
       title: 'Sparowtech Solutions',
-      description: 'Built the current SparowTech site for branding, web design, mobile apps, UI/UX, digital marketing, and IT consulting in Vadodara.',
+      description: 'Built the SparowTech site for branding, web design, apps, marketing, and IT consulting.',
       image: SparowtechImg,
-      tags: ['React', 'HTML', 'CSS', 'JavaScript'],
+      tags: ['Agency', 'React', 'UI/UX'],
       link: 'https://www.sparowtech.com/',
       featured: false
     },
     {
       title: 'Araami-Ecommerce',
-      description: 'Built a WordPress e-commerce website with admin dashboard, secure payments, and product management features.',
+      description: 'Built a WordPress store with product management, secure payments, and an admin dashboard.',
       image: AraamiImg,
-      tags: ['WordPress', 'HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['WordPress', 'WooCommerce', 'E-commerce'],
       link: 'https://araami.com/',
       featured: true
     },
     {
       title: 'Madhav Energy',
-      description: 'Clean and modern solar energy site highlighting EPC services, a detailed project gallery, and PHPMailer-integrated inquiry form..',
-      image: MadhavenergyImg, // <-- Use the imported variable
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+      description: 'Built a solar energy site with EPC services, a project gallery, and an inquiry form.',
+      image: MadhavenergyImg,
+      tags: ['Solar', 'PHP', 'Inquiry Form'],
       link: 'https://www.madhavenergy.com/',
       featured: true
     },
 
     {
       title: 'Heertel Services',
-      description: 'Built a telecommunications website for Heer TeleServices covering wholesale VoIP, MNO services, and business consulting.',
+      description: 'Built a telecom site for wholesale VoIP, MNO services, and business consulting.',
       image: HeerImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['Telecom', 'PHP', 'Corporate'],
       link: 'https://heerteleservices.com/',
       featured: false
     },
     {
       title: 'Bioelixer Renewables',
-      description: 'Bioelixer Renewables is a Ghaziabad based clean energy company advancing sustainability through biofuels (ethanol), compressed biogas (CBG), and solar energy solutions for communities worldwide.',
+      description: 'Built a clean-energy site covering biofuels, compressed biogas, and solar solutions.',
       image: BioImg,
-      tags: ['WordPress', 'HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['WordPress', 'Clean Energy', 'Corporate'],
       link: 'https://bioelixerrenewables.com/',
       featured: false
     },
     {
       title: 'E&E Construction & Remodel',
-      description: 'Built a construction and remodeling website for E&E, with services, a project gallery, and a clear way to start a project.',
+      description: 'Built a construction site with services, a project gallery, and a clear project inquiry path.',
       image: EECNRImg,
-      tags: ['WordPress', 'HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['WordPress', 'Construction', 'Gallery'],
       link: 'https://eandecnr.com/',
       featured: false
     },
     {
       title: 'Oxygen Absorbers',
-      description: 'Oxygen-Absorbers.com is a U.S.-based supplier of oxygen and desiccant packets—such as their "OxySorb" line—designed to extend shelf life and maintain freshness in food packaging by safely removing oxygen. ',
+      description: 'Built a product site for oxygen and desiccant packets used in food packaging.',
       image: OxygenAbsorbersImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['Product Site', 'PHP', 'Packaging'],
       link: 'https://www.oxygen-absorbers.com/',
       featured: false
     },
     {
       title: 'PharmaDesiccant',
-      description: 'Pharma Desiccants offers USFDA-approved packaging to protect medicines, nutraceuticals, and diagnostics.',
+      description: 'Built a packaging site for medicines, nutraceuticals, and diagnostic products.',
       image: PharmaDesiccantImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['Product Site', 'PHP', 'Pharma'],
       link: 'https://www.pharmadesiccants.com/',
       featured: false
     },
     {
       title: 'Botanical Plastics',
-      description: 'Botanical Plastics provides sustainable solutions with eco-machinery, biodegradable materials, and turnkey green manufacturing services',
+      description: 'Built a sustainability site for eco-machinery, biodegradable materials, and green manufacturing.',
       image: BotanicalPlasticsImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['Corporate', 'PHP', 'Sustainability'],
       link: 'https://botanicalplastics.com/',
       featured: false
     },
     {
       title: 'Contil From The Earth',
-      description: 'Contil India Ltd. (Contil Group) is a trusted exporter and processor of premium pulses, spices, flour, and other grocery products, delivering high-quality food items globally. ',
+      description: 'Built an export site for pulses, spices, flour, and other grocery products.',
       image: ContilImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'ASP.NET'],
+      tags: ['Export', 'ASP.NET', 'Food'],
       link: 'https://contilgroup.com/',
       featured: false
     },
     {
       title: 'GCSC Beauty Academy',
-      description: 'GCSC Beauty Academy in Vadodara offers comprehensive professional training in beauty and salon services—including makeup, nails, mehndi, hairstyling, and salon management—designed to empower students with real-world skills.',
+      description: 'Built an academy site for beauty training, salon courses, and student enrollment.',
       image: BeautyAcademyImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['Education', 'PHP', 'Academy'],
       link: 'https://gcscbeautyacademy.in/',
       featured: false
     },
     {
       title: 'Magnam',
-      description: 'Built a project website for Magnam covering dairy and food processing plants, including milk, butter, ice cream, paneer, curd, and ghee lines.',
+      description: 'Built a project site for dairy and food processing plants and production lines.',
       image: DesiccantPakImg,
-      tags: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+      tags: ['Industrial', 'PHP', 'Dairy'],
       link: 'https://www.magnam.in/',
       featured: false
     },
     {
       title: 'ALOIS Solutions',
-      description: 'Alois Solutions is a global talent and IT services provider delivering staffing, MSP support, payroll, and consulting solutions across the US, UK, India, Australia, and beyond.',
+      description: 'Built a services site for staffing, MSP support, payroll, and IT consulting.',
       image: AloisImg,
-      tags: ['React', 'HTML', 'CSS', 'JavaScript'],
+      tags: ['React', 'Staffing', 'Corporate'],
       link: 'https://aloissolutions.com/',
       featured: false
     }
@@ -219,7 +219,7 @@ const Portfolio = () => {
           {visibleProjects.map((project, index) => (
             <Card
               key={index}
-              className={`group shadow-card hover-scale border border-border/20 bg-card/80 backdrop-blur overflow-hidden cursor-pointer ${
+              className={`group flex h-full flex-col shadow-card border border-border/20 bg-card/80 backdrop-blur overflow-hidden cursor-pointer transition-transform duration-300 hover:-translate-y-0.5 ${
                 project.featured ? 'md:col-span-2 lg:col-span-1' : ''
               }`}
 
@@ -229,14 +229,14 @@ const Portfolio = () => {
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                  className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
                 />
               </div>
-              <CardContent className="p-6">
-                <h3 className="text-xl font-semibold mb-3 group-hover:text-primary transition-colors">
+              <CardContent className="flex flex-1 flex-col p-6">
+                <h3 className="text-xl font-semibold mb-3 line-clamp-2 group-hover:text-primary transition-colors">
                   {project.title}
                 </h3>
-                <p className="text-muted-foreground mb-4 leading-relaxed">
+                <p className="text-muted-foreground mb-4 leading-relaxed line-clamp-3 min-h-[4.5rem]">
                   {project.description}
                 </p>
                 <div className="flex flex-wrap gap-2 mb-4">
@@ -248,7 +248,7 @@ const Portfolio = () => {
                 </div>
                 <Button
                   variant="ghost"
-                  className="w-full justify-between group-hover:bg-primary group-hover:text-white transition-colors"
+                  className="mt-auto w-full justify-between group-hover:bg-primary group-hover:text-white transition-colors"
                   onClick={(e) => {
                     e.stopPropagation();
                     handleProjectClick(project.link);

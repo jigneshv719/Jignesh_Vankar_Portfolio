@@ -4,7 +4,6 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { ThemeProvider } from "@/components/ThemeProvider";
-import ParticlesBackground from "@/components/ParticlesBackground";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import ContactData from "./pages/ContactData";
@@ -15,8 +14,6 @@ const App = () => (
   <QueryClientProvider client={queryClient}>
     <ThemeProvider>
       <TooltipProvider>
-        {/* Global particles background */}
-        <ParticlesBackground />
         <Toaster />
         <Sonner />
         <BrowserRouter>

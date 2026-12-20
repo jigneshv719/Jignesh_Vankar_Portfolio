@@ -3,8 +3,12 @@ import { Moon, Sun } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { useTheme } from './ThemeProvider';
 
-const ThemeToggle: React.FC = () => {
-  const { theme, setTheme, isDark } = useTheme();
+type ThemeToggleProps = {
+  inline?: boolean;
+};
+
+const ThemeToggle: React.FC<ThemeToggleProps> = ({ inline = false }) => {
+  const { setTheme, isDark } = useTheme();
 
   const toggleTheme = () => {
     setTheme(isDark ? 'light' : 'dark');
@@ -15,16 +19,20 @@ const ThemeToggle: React.FC = () => {
       onClick={toggleTheme}
       variant="ghost"
       size="icon"
-      className="fixed top-6 right-6 z-50 bg-background/80 backdrop-blur-sm border border-border/50 hover:bg-background/90 transition-all duration-300 shadow-lg hover:shadow-xl rounded-full w-12 h-12"
+      className={
+        inline
+          ? 'h-10 w-10 rounded-full border border-border/50 bg-background/80'
+          : 'fixed top-4 right-4 z-50 h-11 w-11 rounded-full border border-border/50 bg-background/80 shadow-lg'
+      }
       aria-label="Toggle theme"
     >
       {isDark ? (
-        <Sun className="h-5 w-5 text-yellow-500 transition-transform hover:rotate-90" />
+        <Sun className="h-5 w-5 text-yellow-500" />
       ) : (
-        <Moon className="h-5 w-5 text-slate-700 transition-transform hover:rotate-12" />
+        <Moon className="h-5 w-5 text-slate-700" />
       )}
     </Button>
   );
 };
 
-export default ThemeToggle; 
+export default ThemeToggle;

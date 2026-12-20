@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import ThemeToggle from '@/components/ThemeToggle';
 
 const Navigation = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -47,8 +48,8 @@ const Navigation = () => {
           </div>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:block pr-16">
-            <div className="ml-6 flex items-baseline space-x-1">
+          <div className="hidden items-center gap-3 lg:flex">
+            <div className="flex items-baseline space-x-1">
               {navItems.map((item) => (
                 <button
                   key={item.name}
@@ -59,15 +60,18 @@ const Navigation = () => {
                 </button>
               ))}
             </div>
+            <ThemeToggle inline />
           </div>
 
           {/* Mobile menu button */}
-          <div className="lg:hidden mr-14">
+          <div className="flex items-center gap-2 lg:hidden">
+            <ThemeToggle inline />
             <Button
               variant="ghost"
               size="icon"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               className="text-foreground h-10 w-10"
+              aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
             >
               {isMenuOpen ? <X size={20} /> : <Menu size={20} />}
             </Button>

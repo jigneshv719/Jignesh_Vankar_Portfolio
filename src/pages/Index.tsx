@@ -5,15 +5,11 @@ import Portfolio from '@/components/Portfolio';
 import Experience from '@/components/Experience';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
-import ThemeToggle from '@/components/ThemeToggle';
 import CustomCursor from '@/components/CustomCursor';
 
 const Index = () => {
   return (
     <div className="min-h-screen bg-background text-foreground transition-colors duration-300">
-      {/* Theme toggle */}
-      <ThemeToggle />
-
       {/* Custom cursor */}
       <CustomCursor />
 

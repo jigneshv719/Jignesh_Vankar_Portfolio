@@ -22,6 +22,7 @@
     body {
         overflow-x: clip;
         min-width: 320px;
+        font-family: Inter, ui-sans-serif, system-ui, sans-serif;
     }
 
     :root {
@@ -63,7 +64,7 @@
         --skill-icon-color: hsl(259, 100%, 65%);
 
         --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        --hover-scale: 1.05;
+        --hover-scale: 1.015;
         --shadow-elegant: 0 10px 30px -10px hsl(259, 100%, 65%, 0.2);
         --shadow-card: 0 4px 20px -4px hsl(259, 100%, 65%, 0.1);
 
@@ -300,6 +301,31 @@
         color: var(--skill-icon-color);
     }
 
+    .hero-particles {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    .hero-name-outline {
+        color: transparent;
+        -webkit-text-stroke: 1.6px hsl(var(--foreground));
+    }
+
+    .hero-name-fill {
+        background: var(--primary-gradient);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
+    .dark .hero-name-outline {
+        -webkit-text-stroke-color: hsl(210 40% 96%);
+    }
+
     /* Particles background styles */
     #tsparticles {
         position: fixed !important;
@@ -324,7 +350,7 @@
 
     /* Button hover effects */
     .hover-scale:hover {
-        transform: scale(1.05);
+        transform: scale(1.015);
     }
 
     /* Mobile-specific optimizations */
